@@ -1,4 +1,4 @@
-### [Home](#home)
+### [Home](https://github.com/codingdud/AlgoDocHub/wiki)
 ### Table of Contents
 
 - [Beginner DSA (Data Structures and Algorithms)](https://github.com/codingdud/AlgoDocHub/wiki/Beginner-DSA)
