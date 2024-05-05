@@ -1,7 +1,7 @@
 ### [Home](#home)
 ### Table of Contents
 
-- [Beginner DSA (Data Structures and Algorithms)](#beginner-dsa-data-structures-and-algorithms)
+- [Beginner DSA (Data Structures and Algorithms)](https://github.com/codingdud/AlgoDocHub/wiki/Beginner-DSA)
   - [Arrays](#arrays)
   - [Basic Mathematics](#basic-mathematics)
   - [Searching](#searching)
