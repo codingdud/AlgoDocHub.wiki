@@ -1,4 +1,5 @@
-# Table of Contents
+### [Home](#home)
+### Table of Contents
 
 - [Beginner DSA (Data Structures and Algorithms)](#beginner-dsa-data-structures-and-algorithms)
   - [Arrays](#arrays)
