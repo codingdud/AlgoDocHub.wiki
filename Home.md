@@ -1,6 +1,3 @@
-Sure, here's a template for a GitHub wiki page that could serve as the README for AlgoDocHub:
-
----
 
 # AlgoDocHub
 
