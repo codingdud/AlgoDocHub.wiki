@@ -1,0 +1,26 @@
+# Table of Contents
+
+- [Beginner DSA (Data Structures and Algorithms)](#beginner-dsa-data-structures-and-algorithms)
+  - [Arrays](#arrays)
+  - [Basic Mathematics](#basic-mathematics)
+  - [Searching](#searching)
+  - [Sorting](#sorting)
+  - [Strings](#strings)
+
+- [Data Structures](#data-structures)
+  - [Binary Search Trees (BST)](#binary-search-trees-bst)
+  - [Heaps](#heaps)
+  - [Linked Lists](#linked-lists)
+  - [Matrices](#matrices)
+  - [Stacks and Queues](#stacks-and-queues)
+  - [Trees](#trees)
+
+- [Algorithms](#algorithms)
+  - [BinarySearch](#binarysearch)
+  - [BitManipulation](#bitmanipulation)
+  - [DynamicProgramming](#dynamicprogramming)
+  - [Greedy](#greedy)
+  - [NumberTheory](#numbertheory)
+  - [PrefixSum](#prefixsum)
+  - [SortingArrayString](#sortingarraystring)
+  - [TwoPointer](#twopointer)
