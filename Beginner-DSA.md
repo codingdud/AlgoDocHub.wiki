@@ -1,8 +1,8 @@
 ### Beginner DSA (Data Structures and Algorithms)
-1. Arrays
-1. Basic Mathematics
-1. Searching
-1. Sorting
-1. Strings
+  - [Arrays](https://github.com/codingdud/AlgoDocHub/wiki/Arrays)
+  - [Basic Mathematics](#basic-mathematics)
+  - [Searching](#searching)
+  - [Sorting](#sorting)
+  - [Strings](#strings)
 
 
