@@ -18,7 +18,7 @@
 
 - [Algorithms](#algorithms)
   - [BinarySearch](#binarysearch)
-  - [BitManipulation](#bitmanipulation)
+  - [BitManipulation](https://github.com/codingdud/AlgoDocHub/wiki/BitManipulation)
   - [DynamicProgramming](#dynamicprogramming)
   - [Greedy](#greedy)
   - [NumberTheory](#numbertheory)
