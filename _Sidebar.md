@@ -3,7 +3,6 @@
 
 - [Beginner DSA (Data Structures and Algorithms)](https://github.com/codingdud/AlgoDocHub/wiki/Beginner-DSA)
   - [Arrays](https://github.com/codingdud/AlgoDocHub/wiki/Arrays)
-    -[hello array](#this)
   - [Basic Mathematics](#basic-mathematics)
   - [Searching](#searching)
   - [Sorting](#sorting)
