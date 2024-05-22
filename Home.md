@@ -28,7 +28,7 @@ To get started with AlgoDocHub, simply navigate through our organized directory 
 
 - [Algorithms](#algorithms)
   - [BinarySearch](#binarysearch)
-  - [BitManipulation](#bitmanipulation)
+  - [BitManipulation](BitManipulation)
   - [DynamicProgramming](#dynamicprogramming)
   - [Greedy](#greedy)
   - [NumberTheory](#numbertheory)
