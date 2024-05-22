@@ -28,7 +28,7 @@ Bitwise operations are fundamental to many low-level programming tasks, and C++ 
    - [Swap Two Numbers Using Bitwise Operations](#swap-two-numbers-using-bitwise-operations)
    - [XOR of All Numbers from 1 to n](#xor-of-all-numbers-from-1-to-n)
    - [Removing the Last Set Bit Using Different Techniques](#removing-the-last-set-bit-using-different-techniques)
-3. [cp-question](#cpquestion)
+3. [cp-question](bitwise-cp‐questions)
 
 
 
