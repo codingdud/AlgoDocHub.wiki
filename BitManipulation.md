@@ -2,6 +2,36 @@
 
 Bitwise operations are fundamental to many low-level programming tasks, and C++ provides a comprehensive set of operators to manipulate individual bits in an integer. Here, we'll explore the primary bitwise operators and demonstrate their usage through various code examples. Each code snippet will include a brief explanation to aid understanding.
 
+
+
+Certainly! Here's how you can structure the content for a GitHub wiki, complete with a table of contents:
+
+---
+
+## Bitwise Basics in C++
+
+Bitwise operations are fundamental to many low-level programming tasks, and C++ provides a comprehensive set of operators to manipulate individual bits in an integer. Here, we'll explore the primary bitwise operators and demonstrate their usage through various code examples. Each code snippet will include a brief explanation to aid understanding.
+
+### Table of Contents
+1. [Bitwise Operators](#bitwise-operators)
+2. [Examples and Explanations](#examples-and-explanations)
+   - [Basic Bitwise Operations](#basic-bitwise-operations)
+   - [Binary to Decimal Conversion](#binary-to-decimal-conversion)
+   - [Check if the ith Bit is Set](#check-if-the-ith-bit-is-set)
+   - [Check if a Number is a Power of 2](#check-if-a-number-is-a-power-of-2)
+   - [Clear the ith Bit of a Number](#clear-the-ith-bit-of-a-number)
+   - [Count Number of Set Bits](#count-number-of-set-bits)
+   - [Decimal to Binary Conversion](#decimal-to-binary-conversion)
+   - [Check if a Number is Odd or Even](#check-if-a-number-is-odd-or-even)
+   - [Remove the Last Set Bit](#remove-the-last-set-bit)
+   - [Set the ith Bit of a Number](#set-the-ith-bit-of-a-number)
+   - [Swap Two Numbers Using Bitwise Operations](#swap-two-numbers-using-bitwise-operations)
+   - [XOR of All Numbers from 1 to n](#xor-of-all-numbers-from-1-to-n)
+   - [Removing the Last Set Bit Using Different Techniques](#removing-the-last-set-bit-using-different-techniques)
+3. [cp-question](#cpquestion)
+
+
+
 ## Bitwise Operators
 
 1. **AND (`&`)**
