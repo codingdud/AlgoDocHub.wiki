@@ -5,7 +5,7 @@
   - [Arrays](https://github.com/codingdud/AlgoDocHub/wiki/Arrays)
   - [Basic Mathematics](#basic-mathematics)
   - [Searching](#searching)
-  - [Sorting](#sorting)
+  - [Sorting](Sorting-Basics)
   - [Strings](#strings)
 
 - [Data Structures](#data-structures)
