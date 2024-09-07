@@ -1,0 +1,241 @@
+## Table of Contents
+
+1. [XOR and Bit Manipulation](#xor-and-bit-manipulation)
+   - [Count the Number of Bits to Flip to Convert A to B](#count-the-number-of-bits-to-flip-to-convert-a-to-b)
+2. [Kadane's Algorithm](#kadanes-algorithm)
+   - [Maximum Subarray Sum (1D)](#maximum-subarray-sum-1d)
+   - [Maximum Subarray Sum (2D)](#maximum-subarray-sum-2d)
+3. [HashMap Problems](#hashmap-problems)
+   - [Longest Subarray with Sum Zero](#longest-subarray-with-sum-zero)
+4. [Consecutive Sequences](#consecutive-sequences)
+   - [Longest Consecutive Sequence](#longest-consecutive-sequence)
+5. [Merging Intervals](#merging-intervals)
+   - [Merge Overlapping Intervals](#merge-overlapping-intervals)
+6. [Matrix Operations](#matrix-operations)
+   - [Spiral Matrix Traversal](#spiral-matrix-traversal)
+   - [Matrix Rotation](#matrix-rotation)
+7. [Array Rearrangement](#array-rearrangement)
+   - [Rearrange Array Alternating Positive and Negative Elements](#rearrange-array-alternating-positive-and-negative-elements)
+8. [Profit Calculation](#profit-calculation)
+   - [Max Profit by Buying and Selling Stock](#max-profit-by-buying-and-selling-stock)
+
+---
+
+## XOR and Bit Manipulation
+
+### Count the Number of Bits to Flip to Convert A to B
+
+**Question:** Given two integers, find how many bits need to be flipped to convert integer `A` to integer `B`.
+
+**Code Explanation:**
+```cpp
+#include<bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    int countBitsToFlip(int a, int b) {
+        int xorValue = a ^ b;
+        int count = 0;
+        while (xorValue) {
+            xorValue &= xorValue - 1;
+            count++;
+        }
+        return count;
+    }
+};
+
+int main() {
+    Solution s;
+    cout << s.countBitsToFlip(4, 6);
+    return 0;
+}
+```
+
+**Explanation:**
+- The XOR operation between two numbers `A ^ B` identifies which bits are different.
+- Brian Kernighan’s Algorithm (`xorValue &= xorValue - 1`) reduces the number of set bits, and the number of iterations is equal to the number of differing bits.
+- This method efficiently counts how many bits differ between the two numbers.
+
+---
+
+## Kadane's Algorithm
+
+### Maximum Subarray Sum (1D)
+
+**Question:** Find the maximum sum of a contiguous subarray in a given 1D array.
+
+**Code Explanation:**
+```cpp
+#include<bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    int maxSubArraySum(vector<int>& arr) {
+        int maxSum = 0, currentSum = 0;
+        for (int num : arr) {
+            currentSum += num;
+            currentSum = max(currentSum, num);
+            maxSum = max(maxSum, currentSum);
+        }
+        return maxSum;
+    }
+};
+
+int main() {
+    Solution s;
+    vector<int> arr = {1, 7, -9, 8, 6};
+    cout << s.maxSubArraySum(arr);
+    return 0;
+}
+```
+
+**Explanation:**
+- Kadane's Algorithm is used here to find the maximum sum of a contiguous subarray.
+- The algorithm iterates through the array, updating `currentSum` by including the current element or starting a new subarray from that element.
+- The `maxSum` keeps track of the highest sum encountered.
+
+### Maximum Subarray Sum (2D)
+
+**Question:** Find the maximum sum of a contiguous submatrix in a 2D array.
+
+**Code Explanation:**
+```cpp
+#include<bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    int maxSubArraySum1D(vector<int>& arr) {
+        int maxSum = 0, currentSum = 0;
+        for (int num : arr) {
+            currentSum += num;
+            currentSum = max(currentSum, num);
+            maxSum = max(maxSum, currentSum);
+        }
+        return maxSum;
+    }
+
+    int maxSubMatrixSum2D(vector<vector<int>>& matrix) {
+        int maxSum = 0;
+        int rows = matrix.size(), cols = matrix[0].size();
+        for (int left = 0; left < cols; ++left) {
+            vector<int> temp(rows, 0);
+            for (int right = left; right < cols; ++right) {
+                for (int i = 0; i < rows; ++i) {
+                    temp[i] += matrix[i][right];
+                }
+                maxSum = max(maxSum, maxSubArraySum1D(temp));
+            }
+        }
+        return maxSum;
+    }
+};
+
+int main() {
+    Solution s;
+    vector<vector<int>> matrix = {{1, 2, 3}, {3, -9, 4}, {3, -5, 8}};
+    cout << s.maxSubMatrixSum2D(matrix);
+    return 0;
+}
+```
+
+**Explanation:**
+- This is an extension of Kadane's Algorithm to 2D arrays.
+- We iterate through all possible column pairs and treat each pair as a 1D array, finding the maximum subarray sum using the 1D Kadane’s Algorithm.
+
+---
+
+## HashMap Problems
+
+### Longest Subarray with Sum Zero
+
+**Question:** Find the length of the longest subarray with sum 0 in a given array.
+
+**Code Explanation:**
+```cpp
+#include<bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    int longestSubarrayWithZeroSum(vector<int>& arr) {
+        unordered_map<int, int> sumIndexMap;
+        int maxLength = 0, sum = 0;
+        for (int i = 0; i < arr.size(); i++) {
+            sum += arr[i];
+            if (sum == 0) {
+                maxLength = i + 1;
+            }
+            if (sumIndexMap.find(sum) != sumIndexMap.end()) {
+                maxLength = max(maxLength, i - sumIndexMap[sum]);
+            } else {
+                sumIndexMap[sum] = i;
+            }
+        }
+        return maxLength;
+    }
+};
+
+int main() {
+    Solution s;
+    vector<int> arr = {15, -2, 2, -8, 1, 7, 10, 23};
+    cout << s.longestSubarrayWithZeroSum(arr);
+    return 0;
+}
+```
+
+**Explanation:**
+- The idea is to use a HashMap to store the sum at each index.
+- If the same sum appears again, it means the subarray between the previous occurrence and the current index has a sum of 0.
+- The algorithm checks for such subarrays and updates the maximum length accordingly.
+
+---
+
+## Consecutive Sequences
+
+### Longest Consecutive Sequence
+
+**Question:** Find the length of the longest consecutive elements sequence in an unsorted array.
+
+**Code Explanation:**
+```cpp
+#include<bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    int longestConsecutiveSequence(vector<int>& nums) {
+        unordered_set<int> numSet(nums.begin(), nums.end());
+        int longestStreak = 0;
+        for (int num : nums) {
+            if (numSet.find(num - 1) == numSet.end()) {
+                int currentNum = num;
+                int currentStreak = 1;
+                while (numSet.find(currentNum + 1) != numSet.end()) {
+                    currentNum += 1;
+                    currentStreak += 1;
+                }
+                longestStreak = max(longestStreak, currentStreak);
+            }
+        }
+        return longestStreak;
+    }
+};
+
+int main() {
+    Solution s;
+    vector<int> nums = {100, 4, 200, 1, 3, 2};
+    cout << s.longestConsecutiveSequence(nums);
+    return 0;
+}
+```
+
+**Explanation:**
+- This algorithm uses an unordered set to store the elements of the array.
+- For each number, it checks if it is the start of a sequence by verifying if `num - 1` exists.
+- It then counts the consecutive sequence starting from that number and updates the maximum length.
+
+---
+
