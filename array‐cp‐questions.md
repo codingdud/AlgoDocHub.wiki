@@ -502,4 +502,4 @@ int main() {
 - The algorithm keeps track of the minimum price encountered and the maximum profit achievable based on that price.
 - It iterates through the prices, updating the minimum price and maximum profit accordingly.
 
-[go up](#count-the-number-of-bits-to-flip-to-convert-a-to-b)
+[go up](#table-of-contents)
