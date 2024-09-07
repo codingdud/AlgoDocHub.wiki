@@ -1,6 +1,8 @@
 
 This code demonstrates the basic usage of arrays in C++. It initializes an array of integers, accesses and prints its elements, and calculates its size. Additionally, it shows how to use vectors as an alternative to arrays, providing dynamic resizing and other features.
 
+3. [cp-question](array-cp‐questions)
+
 ```cpp
 #include <iostream>
 #include <vector>
