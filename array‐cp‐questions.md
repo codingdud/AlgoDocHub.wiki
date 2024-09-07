@@ -19,6 +19,7 @@
 8. [Profit Calculation](#profit-calculation)
    - [Max Profit by Buying and Selling Stock](#max-profit-by-buying-and-selling-stock)
 
+
 ---
 
 ## XOR and Bit Manipulation
