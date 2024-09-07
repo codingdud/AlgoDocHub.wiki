@@ -1,7 +1,3 @@
-Sure, I'll reorder the content to match the Table of Contents. Here's the updated and organized document:
-
----
-
 ## Table of Contents
 
 1. [XOR and Bit Manipulation](#xor-and-bit-manipulation)
@@ -506,6 +502,3 @@ int main() {
 - The algorithm keeps track of the minimum price encountered and the maximum profit achievable based on that price.
 - It iterates through the prices, updating the minimum price and maximum profit accordingly.
 
----
-
-Feel free to adjust or add any additional details as needed!
