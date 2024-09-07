@@ -18,7 +18,7 @@
 
 **Function:** `findAnagramPattern()`
 
-**Description:** Finds the starting index of the first substring in `s1` that is an anagram of `s2`.
+**Description:** Identifies the starting index of the first substring in `s1` that is an anagram of `s2`.
 
 **Code:**
 ```cpp
@@ -59,8 +59,11 @@ int main() {
 ```
 
 **Explanation:**
-- **Purpose:** Identify if there is a substring in `s1` which is an anagram of `s2`.
-- **Approach:** Slide a window of size `m` (length of `s2`) across `s1`, sort the substring and compare it with the sorted `s2`.
+- **Purpose:** To find if there is a substring in `s1` which is an anagram of `s2`.
+- **Example:**
+  - **Input:** `s1 = "abbcdffhabc"`, `s2 = "abc"`
+  - **Process:** Slide a window of size `3` (length of `s2`) across `s1`, sort both the substring and `s2`, and compare. When a match is found, print the starting index.
+  - **Output:** The program finds the substring "abc" starting at index `7` which is an anagram of `s2`.
 
 ---
 
@@ -68,7 +71,7 @@ int main() {
 
 **Function:** `areAnagrams()`
 
-**Description:** Checks if two strings are anagrams of each other.
+**Description:** Determines if two strings are anagrams of each other.
 
 **Code:**
 ```cpp
@@ -102,8 +105,11 @@ int main() {
 ```
 
 **Explanation:**
-- **Purpose:** Determine if two strings are anagrams.
-- **Approach:** Use a frequency map to count characters in both strings and compare.
+- **Purpose:** To check if two strings are anagrams by comparing character counts.
+- **Example:**
+  - **Input:** `s1 = "CAT"`, `s2 = "ACT"`
+  - **Process:** Count the frequency of each character in both strings. If the frequencies match, they are anagrams.
+  - **Output:** `1` (true) indicating that "CAT" and "ACT" are anagrams.
 
 ---
 
@@ -135,8 +141,11 @@ int main() {
 ```
 
 **Explanation:**
-- **Purpose:** Concatenate `s1` and `s2` with maximum overlap.
-- **Approach:** Find the longest suffix of `s1` that matches the prefix of `s2` and concatenate accordingly.
+- **Purpose:** To concatenate `s1` and `s2` such that they overlap as much as possible.
+- **Example:**
+  - **Input:** `s1 = "ahello"`, `s2 = "lolo"`
+  - **Process:** Find the longest suffix of `s1` that matches the prefix of `s2` and concatenate `s1` with the non-overlapping part of `s2`.
+  - **Output:** `"ahellolo"`
 
 ---
 
@@ -144,7 +153,7 @@ int main() {
 
 **Function:** `compareStringsAfterBackspace()`
 
-**Description:** Compares two strings after removing characters represented by backspace (`#`).
+**Description:** Compares two strings after removing characters indicated by backspaces (`#`).
 
 **Code:**
 ```cpp
@@ -188,8 +197,11 @@ int main() {
 ```
 
 **Explanation:**
-- **Purpose:** Compare two strings after simulating backspace operations.
-- **Approach:** Process each string to remove characters as indicated by `#` and then compare.
+- **Purpose:** To compare two strings after simulating the effect of backspace operations.
+- **Example:**
+  - **Input:** `s1 = "abb#c"`, `s2 = "ad#c"`
+  - **Process:** Remove characters before and after backspaces and then compare the processed strings.
+  - **Output:** `1` (true) indicating that "abc" and "ac" are equal after processing.
 
 ---
 
@@ -234,8 +246,19 @@ int main() {
 ```
 
 **Explanation:**
-- **Purpose:** Count and display the frequency of each word in a given string.
-- **Approach:** Use a hash map to count occurrences of each word separated by spaces.
+- **Purpose:** To count how often each word appears in the string.
+- **Example:**
+  - **Input:** `s = "I am a good lol animal I am a good animal"`
+  - **Process:** Split the string into words and use a map to count each word’s occurrences.
+  - **Output:** 
+    ```
+    I:2
+    am:2
+    a:2
+    good:2
+    lol:1
+    animal:2
+    ```
 
 ---
 
@@ -243,7 +266,7 @@ int main() {
 
 **Function:** `longestSubstringWithLimitedReplacements()`
 
-**Description:** Finds the length of the longest substring where you can replace up to `k` characters to make all characters in the substring the same.
+**Description:** Finds the length of the longest substring where up to `k` characters can be replaced to make all characters in the substring the same.
 
 **Code:**
 ```cpp
@@ -287,8 +310,11 @@ int main() {
 ```
 
 **Explanation:**
-- **Purpose:** Find the longest substring where you can replace up to `k` characters to achieve a uniform substring.
-- **Approach:** Use a sliding window with a frequency map to keep track of character counts and adjust the window size based on allowed replacements.
+- **Purpose:** To find the length of the longest substring where you can replace up to `k` characters to make all characters the same.
+- **Example:**
+  - **Input:** `str = "ABAB"`, `k = 2`
+  - **Process:** Use a sliding window to find the longest substring where the number of characters not equal to the most frequent character is less than or equal to `k`.
+  - **Output:** `4`, because "ABAB" can be transformed to "AAAA" by replacing 2 characters.
 
 ---
 
@@ -296,7 +322,9 @@ int main() {
 
 **Function:** `reverseWordsInString()`
 
-**Description:** Reverses the order of words in a string while keeping the words themselves intact.
+**Description:**
+
+ Reverses the order of words in the given string.
 
 **Code:**
 ```cpp
@@ -311,7 +339,7 @@ public:
         
         for (char c : s) {
             if (c != ' ') {
-                word.push_back(c);
+                word = c + word;
             } else {
                 result = word + ' ' + result;
                 word.clear();
@@ -329,10 +357,11 @@ int main() {
 ```
 
 **Explanation:**
-
-
-- **Purpose:** Reverse the order of words in a string.
-- **Approach:** Traverse the string, build words, and prepend them to the result.
+- **Purpose:** To reverse the order of words in the string while keeping the characters in each word unchanged.
+- **Example:**
+  - **Input:** `s = "hello world"`
+  - **Process:** Build words in reverse order and prepend to the result.
+  - **Output:** `"world hello"`
 
 ---
 
@@ -373,8 +402,11 @@ int main() {
 ```
 
 **Explanation:**
-- **Purpose:** Reverse the characters of each individual word in a string.
-- **Approach:** Build each word in reverse order and append to the result.
+- **Purpose:** To reverse the characters of each individual word in the string.
+- **Example:**
+  - **Input:** `s = "hello world"`
+  - **Process:** Reverse each word independently and concatenate them with spaces.
+  - **Output:** `"olleh dlrow"`
 
 ---
 
@@ -422,8 +454,11 @@ int main() {
 ```
 
 **Explanation:**
-- **Purpose:** Find the length of the longest substring containing exactly `k` unique characters.
-- **Approach:** Use a sliding window and a frequency map to manage unique characters.
+- **Purpose:** To find the length of the longest substring containing exactly `k` unique characters.
+- **Example:**
+  - **Input:** `s = "abcabcbb"`, `k = 2`
+  - **Process:** Use a sliding window to count unique characters and adjust the window to maintain exactly `k` unique characters.
+  - **Output:** `4`, because "bcbc" is the longest substring with exactly 2 unique characters.
 
 ---
 
@@ -468,8 +503,11 @@ int main() {
 ```
 
 **Explanation:**
-- **Purpose:** Find the length of the longest substring without repeating characters.
-- **Approach:** Use a sliding window with a map to keep track of the last index of each character.
+- **Purpose:** To find the length of the longest substring without repeating characters.
+- **Example:**
+  - **Input:** `s = "abcabcbb"`
+  - **Process:** Use a sliding window to track the last index of each character and adjust the window to avoid duplicates.
+  - **Output:** `3`, because "abc" is the longest substring without repeating characters.
 
 ---
 
@@ -503,5 +541,8 @@ int main() {
 ```
 
 **Explanation:**
-- **Purpose:** Count the number of unique characters in a string.
-- **Approach:** Use an unordered set to collect unique characters and count them.
+- **Purpose:** To count the number of unique characters in a string.
+- **Example:**
+  - **Input:** `s = "ababababa"`
+  - **Process:** Insert each character into a set, which automatically handles duplicates.
+  - **Output:** `2`, because the unique characters are 'a' and 'b'.
