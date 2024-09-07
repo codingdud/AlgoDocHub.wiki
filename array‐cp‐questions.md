@@ -1,3 +1,7 @@
+Sure, I'll reorder the content to match the Table of Contents. Here's the updated and organized document:
+
+---
+
 ## Table of Contents
 
 1. [XOR and Bit Manipulation](#xor-and-bit-manipulation)
@@ -270,3 +274,238 @@ public:
                 merged.back()[1] = max(merged.back()[1], intervals[i][1]);
             } else {
                 // If no overlap, add the current interval to `
+
+merged`
+                merged.push_back(intervals[i]);
+            }
+        }
+        
+        return merged;
+    }
+};
+
+int main() {
+    Solution s;
+    vector<vector<int>> intervals = {{1, 3}, {2, 6}, {8, 10}, {15, 18}};
+    vector<vector<int>> result = s.mergeIntervals(intervals);
+    for (auto& interval : result) {
+        cout << "[" << interval[0] << ", " << interval[1] << "] ";
+    }
+    return 0;
+}
+```
+
+**Explanation:**
+- The algorithm sorts the intervals by their starting points.
+- It then iterates through the sorted intervals and merges any that overlap.
+- Non-overlapping intervals are added to the result as is.
+
+---
+
+## Matrix Operations
+
+### Spiral Matrix Traversal
+
+**Question:** Given a matrix, traverse it in spiral order.
+
+**Code Explanation:**
+```cpp
+#include<bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    vector<int> spiralOrder(vector<vector<int>>& matrix) {
+        vector<int> result;
+        if (matrix.empty()) return result;
+        
+        int top = 0, bottom = matrix.size() - 1;
+        int left = 0, right = matrix[0].size() - 1;
+        
+        while (top <= bottom && left <= right) {
+            // Traverse from left to right
+            for (int i = left; i <= right; i++) {
+                result.push_back(matrix[top][i]);
+            }
+            top++;
+            
+            // Traverse from top to bottom
+            for (int i = top; i <= bottom; i++) {
+                result.push_back(matrix[i][right]);
+            }
+            right--;
+            
+            if (top <= bottom) {
+                // Traverse from right to left
+                for (int i = right; i >= left; i--) {
+                    result.push_back(matrix[bottom][i]);
+                }
+                bottom--;
+            }
+            
+            if (left <= right) {
+                // Traverse from bottom to top
+                for (int i = bottom; i >= top; i--) {
+                    result.push_back(matrix[i][left]);
+                }
+                left++;
+            }
+        }
+        
+        return result;
+    }
+};
+
+int main() {
+    Solution s;
+    vector<vector<int>> matrix = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
+    vector<int> result = s.spiralOrder(matrix);
+    for (int num : result) {
+        cout << num << " ";
+    }
+    return 0;
+}
+```
+
+**Explanation:**
+- The algorithm uses four boundaries (`top`, `bottom`, `left`, `right`) to keep track of the edges of the matrix that need to be processed.
+- It traverses the matrix in a spiral order by adjusting the boundaries and processing the elements accordingly.
+
+### Matrix Rotation
+
+**Question:** Rotate a matrix 90 degrees clockwise.
+
+**Code Explanation:**
+```cpp
+#include<bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    void rotateMatrix(vector<vector<int>>& matrix) {
+        int n = matrix.size();
+        
+        // Transpose the matrix
+        for (int i = 0; i < n; i++) {
+            for (int j = i; j < n; j++) {
+                swap(matrix[i][j], matrix[j][i]);
+            }
+        }
+        
+        // Reverse each row
+        for (int i = 0; i < n; i++) {
+            reverse(matrix[i].begin(), matrix[i].end());
+        }
+    }
+};
+
+int main() {
+    Solution s;
+    vector<vector<int>> matrix = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
+    s.rotateMatrix(matrix);
+    for (auto& row : matrix) {
+        for (int num : row) {
+            cout << num << " ";
+        }
+        cout << endl;
+    }
+    return 0;
+}
+```
+
+**Explanation:**
+- The algorithm first transposes the matrix by swapping `matrix[i][j]` with `matrix[j][i]`.
+- It then reverses each row to complete the 90-degree clockwise rotation.
+
+---
+
+## Array Rearrangement
+
+### Rearrange Array Alternating Positive and Negative Elements
+
+**Question:** Rearrange an array such that positive and negative numbers are alternated.
+
+**Code Explanation:**
+```cpp
+#include<bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    void rearrangeArray(vector<int>& arr) {
+        int n = arr.size();
+        vector<int> result(n);
+        int posIndex = 0, negIndex = 1;
+        
+        for (int num : arr) {
+            if (num >= 0) {
+                result[posIndex] = num;
+                posIndex += 2;
+            } else {
+                result[negIndex] = num;
+                negIndex += 2;
+            }
+        }
+        
+        arr = result;
+    }
+};
+
+int main() {
+    Solution s;
+    vector<int> arr = {1, -2, 3, -4, 5, -6};
+    s.rearrangeArray(arr);
+    for (int num : arr) {
+        cout << num << " ";
+    }
+    return 0;
+}
+```
+
+**Explanation:**
+- The algorithm uses two indices to place positive and negative numbers in the result array at alternating positions.
+- The result array is then copied back to the original array.
+
+---
+
+## Profit Calculation
+
+### Max Profit by Buying and Selling Stock
+
+**Question:** Find the maximum profit by buying and selling a stock with a given list of prices.
+
+**Code Explanation:**
+```cpp
+#include<bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    int maxProfit(vector<int>& prices) {
+        int minPrice = INT_MAX;
+        int maxProfit = 0;
+        
+        for (int price : prices) {
+            minPrice = min(minPrice, price);
+            maxProfit = max(maxProfit, price - minPrice);
+        }
+        
+        return maxProfit;
+    }
+};
+
+int main() {
+    Solution s;
+    vector<int> prices = {7, 1, 5, 3, 6, 4};
+    cout << s.maxProfit(prices);
+    return 0;
+}
+```
+
+**Explanation:**
+- The algorithm keeps track of the minimum price encountered and the maximum profit achievable based on that price.
+- It iterates through the prices, updating the minimum price and maximum profit accordingly.
+
+---
+
+Feel free to adjust or add any additional details as needed!
