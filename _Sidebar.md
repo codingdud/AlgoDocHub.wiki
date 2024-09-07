@@ -4,9 +4,9 @@
 - [Beginner DSA (Data Structures and Algorithms)](https://github.com/codingdud/AlgoDocHub/wiki/Beginner-DSA)
   - [Arrays](https://github.com/codingdud/AlgoDocHub/wiki/Arrays)
   - [Basic Mathematics](basic-mathematics)
-  - [Searching](#searching)
+  - [Searching](searching)
   - [Sorting](Sorting-Basics)
-  - [Strings](#strings)
+  - [Strings](strings)
 
 - [Data Structures](#data-structures)
   - [Binary Search Trees (BST)](#binary-search-trees-bst)
