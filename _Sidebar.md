@@ -8,7 +8,7 @@
   - [Sorting](Sorting-Basics)
   - [Strings](strings)
 
-- [Data Structures](#data-structures)
+- [Data Structures](https://github.com/codingdud/AlgoDocHub/wiki/Data-Structures)
   - [Binary Search Trees (BST)](#binary-search-trees-bst)
   - [Heaps](#heaps)
   - [Linked Lists](#linked-lists)
