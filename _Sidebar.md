@@ -9,7 +9,7 @@
   - [Strings](strings)
 
 - [Data Structures](https://github.com/codingdud/AlgoDocHub/wiki/Data-Structures)
-  - [Binary Search Trees (BST)](#binary-search-trees-bst)
+  - [Binary Search Trees (BST)](https://github.com/codingdud/AlgoDocHub/wiki/Data-Structures#binary-search-tree-bst)
   - [Heaps](#heaps)
   - [Linked Lists](#linked-lists)
   - [Matrices](#matrices)
