@@ -16,7 +16,7 @@
   - [Stacks and Queues](#stacks-and-queues)
   - [Trees](#trees)
 
-- [Algorithms](#algorithms)
+- [Algorithms](https://github.com/codingdud/AlgoDocHub/wiki/Algorithms)
   - [BinarySearch](#binarysearch)
   - [Backtracking](https://github.com/codingdud/AlgoDocHub/wiki/Backtracking)
   - [BitManipulation](https://github.com/codingdud/AlgoDocHub/wiki/BitManipulation)
