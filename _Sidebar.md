@@ -20,7 +20,7 @@
   - [BinarySearch](#binarysearch)
   - [Backtracking](https://github.com/codingdud/AlgoDocHub/wiki/Backtracking)
   - [BitManipulation](https://github.com/codingdud/AlgoDocHub/wiki/BitManipulation)
-  - [DynamicProgramming](#dynamicprogramming)
+  - [DynamicProgramming](https://github.com/codingdud/AlgoDocHub/wiki/Dynamic-Programming)
   - [Greedy](#greedy)
   - [NumberTheory](#numbertheory)
   - [PrefixSum](#prefixsum)
